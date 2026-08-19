@@ -1,0 +1,1543 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14803d4e3bfa4b0d87e8ad6d50d2e17f, type: 3}
+  m_Name: painter_recovery
+  m_EditorClassIdentifier: UMA.TexturePaint.Runtime::UMA.TexturePaint.TexturePaintDocument
+  schemaVersion: 20
+  documentId: a09ba0929fe5407c96edf1fe5c58e6e1
+  revisionId: bf30c728fb854bdaa232ec3a25dc419c
+  avatarName: Avatar
+  avatarGlobalObjectId: 
+  launchContext:
+    kind: 1
+    sourceMode: 1
+    selectedSlot: {fileID: 11400000, guid: 0297241878a46a44d908d4c2a40e3806, type: 2}
+    umaMaterial: {fileID: 11400000, guid: 9d92d05e8b35694438ad80df5c4eb7b4, type: 2}
+    selectedSlotGuid: 0297241878a46a44d908d4c2a40e3806
+    umaMaterialGuid: 9d92d05e8b35694438ad80df5c4eb7b4
+    udimGroupId: 
+    resolution: 2048
+    standaloneMeshTransformVersion: 2
+    fixupRotations: 0
+    slotRotationEuler: {x: 0, y: 0, z: 0}
+    members:
+    - slot: {fileID: 11400000, guid: 0297241878a46a44d908d4c2a40e3806, type: 2}
+      overlay: {fileID: 11400000, guid: 22aa90be901af2740b348981f69c27bc, type: 2}
+      slotGuid: 0297241878a46a44d908d4c2a40e3806
+      overlayGuid: 22aa90be901af2740b348981f69c27bc
+      sourceFingerprint: b81e21752763bae8646d048a33cbaecb
+      tileNumber: 0
+  createdUtc: 2026-08-09T03:30:01.2526090Z
+  lastSavedUtc: 2026-08-09T03:35:00.3667623Z
+  recoverySnapshot: 1
+  recoveryContextKey: d3c8032897fda31f71a9118240e5aa90
+  editorStateJson: '{"version":16,"documentGuid":"","selectedSurface":0,"selectedSlots":["F_ChallengerBoots_slot"],"selectedChannel":0,"sourceMode":1,"tool":8,"paintSource":2,"sourceTextureGuid":"","sourceSpriteGlobalId":"","sourceOverlayGuid":"","sourceColor":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"mirrorX":false,"limitStrokeCoverage":false,"normalConvention":0,"strokeStabilization":0.0,"directionSmoothing":0.3499999940395355,"projectionDepth":0.5,"normalAngleLimit":90.0,"paintBackfaces":false,"pressureAffectsFlow":true,"pressureAffectsSize":false,"historyBudgetMB":256,"coverageBudgetMB":128,"brushAssetGuid":"","brushLibraryGuid":"","exportFolder":"Assets/UMA/OverlayPainter/Generated","exportTemplateGuid":"","materials":[{"materialName":"UMA3_Lit_Opaque(Metal)","surfaceIndex":0,"activeLayer":0,"layers":[{"name":"Paint
+    Layer 2","visible":true,"opacity":1.0,"blendMode":0,"effects":{"stack":[{"id":"660bff0376164d54ada431b916e05653","kind":2,"enabled":false,"channel":0,"color":{"r":0.0,"g":0.0,"b":0.0,"a":0.75},"width":8.0,"smoothness":0.25,"curve":{"serializedVersion":"2","m_Curve":[{"serializedVersion":"3","time":0.0,"value":1.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0},{"serializedVersion":"3","time":1.0,"value":0.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0}],"m_PreInfinity":2,"m_PostInfinity":2,"m_RotationOrder":4},"offset":{"x":0.0,"y":0.0},"blendMode":0,"level":1.0,"edgeFadeStart":0.75,"edgeFadeSize":1.0,"ribbonSide":2,"secondaryColor":{"r":0.0,"g":0.0,"b":0.0,"a":1.0},"ribbonLeftTone":0,"ribbonRightTone":1,"ribbonLeftOffset":0.0,"ribbonRightOffset":0.0,"stitchRows":0,"stitchThreadSize":0.012000000104308129,"stitchLength":0.07999999821186066,"stitchInset":0.05999999865889549,"texture1":{"instanceID":0},"texture2":{"instanceID":0},"textureTiling1":{"x":1.0,"y":1.0},"textureTiling2":{"x":1.0,"y":1.0},"textureOffset1":{"x":0.0,"y":0.0},"textureOffset2":{"x":0.0,"y":0.0},"textureRotation1":0.0,"textureRotation2":0.0,"textureOpacity1":1.0,"textureOpacity2":1.0,"secondaryBlendMode":0,"saturation":1.0,"brightness":0.0,"contrast":0.0,"hue":0.0},{"id":"44eac6af69644650b2c855bb7addb15e","kind":4,"enabled":false,"channel":0,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"width":8.0,"smoothness":0.25,"curve":{"serializedVersion":"2","m_Curve":[{"serializedVersion":"3","time":0.0,"value":1.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0},{"serializedVersion":"3","time":1.0,"value":0.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0}],"m_PreInfinity":2,"m_PostInfinity":2,"m_RotationOrder":4},"offset":{"x":0.0,"y":0.0},"blendMode":0,"level":1.0,"edgeFadeStart":0.75,"edgeFadeSize":1.0,"ribbonSide":2,"secondaryColor":{"r":0.0,"g":0.0,"b":0.0,"a":1.0},"ribbonLeftTone":0,"ribbonRightTone":1,"ribbonLeftOffset":0.0,"ribbonRightOffset":0.0,"stitchRows":0,"stitchThreadSize":0.012000000104308129,"stitchLength":0.07999999821186066,"stitchInset":0.05999999865889549,"texture1":{"instanceID":0},"texture2":{"instanceID":0},"textureTiling1":{"x":1.0,"y":1.0},"textureTiling2":{"x":1.0,"y":1.0},"textureOffset1":{"x":0.0,"y":0.0},"textureOffset2":{"x":0.0,"y":0.0},"textureRotation1":0.0,"textureRotation2":0.0,"textureOpacity1":1.0,"textureOpacity2":1.0,"secondaryBlendMode":0,"saturation":1.0,"brightness":0.0,"contrast":0.0,"hue":0.0},{"id":"8e4417b4fc324e52ad36c88b8f97bfa2","kind":0,"enabled":false,"channel":0,"color":{"r":0.0,"g":0.0,"b":0.0,"a":1.0},"width":2.0,"smoothness":0.25,"curve":{"serializedVersion":"2","m_Curve":[{"serializedVersion":"3","time":0.0,"value":1.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0},{"serializedVersion":"3","time":1.0,"value":0.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0}],"m_PreInfinity":2,"m_PostInfinity":2,"m_RotationOrder":4},"offset":{"x":0.0,"y":0.0},"blendMode":0,"level":1.0,"edgeFadeStart":0.75,"edgeFadeSize":1.0,"ribbonSide":2,"secondaryColor":{"r":0.0,"g":0.0,"b":0.0,"a":1.0},"ribbonLeftTone":0,"ribbonRightTone":1,"ribbonLeftOffset":0.0,"ribbonRightOffset":0.0,"stitchRows":0,"stitchThreadSize":0.012000000104308129,"stitchLength":0.07999999821186066,"stitchInset":0.05999999865889549,"texture1":{"instanceID":0},"texture2":{"instanceID":0},"textureTiling1":{"x":1.0,"y":1.0},"textureTiling2":{"x":1.0,"y":1.0},"textureOffset1":{"x":0.0,"y":0.0},"textureOffset2":{"x":0.0,"y":0.0},"textureRotation1":0.0,"textureRotation2":0.0,"textureOpacity1":1.0,"textureOpacity2":1.0,"secondaryBlendMode":0,"saturation":1.0,"brightness":0.0,"contrast":0.0,"hue":0.0},{"id":"33a1d05354994d59b69dca0733703569","kind":1,"enabled":false,"channel":0,"color":{"r":0.0,"g":0.0,"b":0.0,"a":0.75},"width":8.0,"smoothness":0.25,"curve":{"serializedVersion":"2","m_Curve":[{"serializedVersion":"3","time":0.0,"value":1.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0},{"serializedVersion":"3","time":1.0,"value":0.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0}],"m_PreInfinity":2,"m_PostInfinity":2,"m_RotationOrder":4},"offset":{"x":0.0,"y":0.0},"blendMode":0,"level":1.0,"edgeFadeStart":0.75,"edgeFadeSize":1.0,"ribbonSide":2,"secondaryColor":{"r":0.0,"g":0.0,"b":0.0,"a":1.0},"ribbonLeftTone":0,"ribbonRightTone":1,"ribbonLeftOffset":0.0,"ribbonRightOffset":0.0,"stitchRows":0,"stitchThreadSize":0.012000000104308129,"stitchLength":0.07999999821186066,"stitchInset":0.05999999865889549,"texture1":{"instanceID":0},"texture2":{"instanceID":0},"textureTiling1":{"x":1.0,"y":1.0},"textureTiling2":{"x":1.0,"y":1.0},"textureOffset1":{"x":0.0,"y":0.0},"textureOffset2":{"x":0.0,"y":0.0},"textureRotation1":0.0,"textureRotation2":0.0,"textureOpacity1":1.0,"textureOpacity2":1.0,"secondaryBlendMode":0,"saturation":1.0,"brightness":0.0,"contrast":0.0,"hue":0.0},{"id":"19ad6c37a6574555950555c813d1b5eb","kind":3,"enabled":false,"channel":0,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"width":8.0,"smoothness":0.25,"curve":{"serializedVersion":"2","m_Curve":[{"serializedVersion":"3","time":0.0,"value":1.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0},{"serializedVersion":"3","time":1.0,"value":0.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0}],"m_PreInfinity":2,"m_PostInfinity":2,"m_RotationOrder":4},"offset":{"x":0.0,"y":0.0},"blendMode":0,"level":1.0,"edgeFadeStart":0.75,"edgeFadeSize":1.0,"ribbonSide":2,"secondaryColor":{"r":0.0,"g":0.0,"b":0.0,"a":1.0},"ribbonLeftTone":0,"ribbonRightTone":1,"ribbonLeftOffset":0.0,"ribbonRightOffset":0.0,"stitchRows":0,"stitchThreadSize":0.012000000104308129,"stitchLength":0.07999999821186066,"stitchInset":0.05999999865889549,"texture1":{"instanceID":0},"texture2":{"instanceID":0},"textureTiling1":{"x":1.0,"y":1.0},"textureTiling2":{"x":1.0,"y":1.0},"textureOffset1":{"x":0.0,"y":0.0},"textureOffset2":{"x":0.0,"y":0.0},"textureRotation1":0.0,"textureRotation2":0.0,"textureOpacity1":1.0,"textureOpacity2":1.0,"secondaryBlendMode":0,"saturation":1.0,"brightness":0.0,"contrast":0.0,"hue":0.0},{"id":"7a94ecda8e1e4cd4a158c3f9c841ead6","kind":5,"enabled":false,"channel":0,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"width":1.0,"smoothness":0.25,"curve":{"serializedVersion":"2","m_Curve":[{"serializedVersion":"3","time":0.0,"value":1.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0},{"serializedVersion":"3","time":1.0,"value":0.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0}],"m_PreInfinity":2,"m_PostInfinity":2,"m_RotationOrder":4},"offset":{"x":0.0,"y":0.0},"blendMode":0,"level":1.0,"edgeFadeStart":0.75,"edgeFadeSize":1.0,"ribbonSide":2,"secondaryColor":{"r":0.0,"g":0.0,"b":0.0,"a":1.0},"ribbonLeftTone":0,"ribbonRightTone":1,"ribbonLeftOffset":0.0,"ribbonRightOffset":0.0,"stitchRows":0,"stitchThreadSize":0.012000000104308129,"stitchLength":0.07999999821186066,"stitchInset":0.05999999865889549,"texture1":{"instanceID":0},"texture2":{"instanceID":0},"textureTiling1":{"x":1.0,"y":1.0},"textureTiling2":{"x":1.0,"y":1.0},"textureOffset1":{"x":0.0,"y":0.0},"textureOffset2":{"x":0.0,"y":0.0},"textureRotation1":0.0,"textureRotation2":0.0,"textureOpacity1":1.0,"textureOpacity2":1.0,"secondaryBlendMode":0,"saturation":1.0,"brightness":0.0,"contrast":0.0,"hue":0.0},{"id":"eea74c6138214256805331a336a22653","kind":9,"enabled":false,"channel":0,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"width":8.0,"smoothness":0.25,"curve":{"serializedVersion":"2","m_Curve":[{"serializedVersion":"3","time":0.0,"value":1.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0},{"serializedVersion":"3","time":1.0,"value":0.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0}],"m_PreInfinity":2,"m_PostInfinity":2,"m_RotationOrder":4},"offset":{"x":0.0,"y":0.0},"blendMode":0,"level":1.0,"edgeFadeStart":0.75,"edgeFadeSize":1.0,"ribbonSide":2,"secondaryColor":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"ribbonLeftTone":0,"ribbonRightTone":1,"ribbonLeftOffset":0.0,"ribbonRightOffset":0.0,"stitchRows":0,"stitchThreadSize":0.012000000104308129,"stitchLength":0.07999999821186066,"stitchInset":0.05999999865889549,"texture1":{"instanceID":0},"texture2":{"instanceID":0},"textureTiling1":{"x":1.0,"y":1.0},"textureTiling2":{"x":1.0,"y":1.0},"textureOffset1":{"x":0.0,"y":0.0},"textureOffset2":{"x":0.0,"y":0.0},"textureRotation1":0.0,"textureRotation2":0.0,"textureOpacity1":1.0,"textureOpacity2":1.0,"secondaryBlendMode":0,"saturation":1.0,"brightness":0.0,"contrast":0.0,"hue":0.0},{"id":"20273fa5beaa4f7987894c4a2a93256f","kind":10,"enabled":false,"channel":0,"color":{"r":0.0,"g":0.0,"b":0.0,"a":1.0},"width":8.0,"smoothness":0.25,"curve":{"serializedVersion":"2","m_Curve":[{"serializedVersion":"3","time":0.0,"value":1.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0},{"serializedVersion":"3","time":1.0,"value":0.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0}],"m_PreInfinity":2,"m_PostInfinity":2,"m_RotationOrder":4},"offset":{"x":0.0,"y":0.0},"blendMode":0,"level":1.0,"edgeFadeStart":0.75,"edgeFadeSize":1.0,"ribbonSide":2,"secondaryColor":{"r":0.0,"g":0.0,"b":0.0,"a":1.0},"ribbonLeftTone":0,"ribbonRightTone":1,"ribbonLeftOffset":0.0,"ribbonRightOffset":0.0,"stitchRows":0,"stitchThreadSize":0.012000000104308129,"stitchLength":0.07999999821186066,"stitchInset":0.05999999865889549,"texture1":{"instanceID":0},"texture2":{"instanceID":0},"textureTiling1":{"x":1.0,"y":1.0},"textureTiling2":{"x":1.0,"y":1.0},"textureOffset1":{"x":0.0,"y":0.0},"textureOffset2":{"x":0.0,"y":0.0},"textureRotation1":0.0,"textureRotation2":0.0,"textureOpacity1":1.0,"textureOpacity2":1.0,"secondaryBlendMode":0,"saturation":1.0,"brightness":0.0,"contrast":0.0,"hue":0.0},{"id":"c1e26ac2e8b342419df7936072e6f8fb","kind":6,"enabled":false,"channel":0,"color":{"r":0.0,"g":0.0,"b":0.0,"a":1.0},"width":8.0,"smoothness":0.25,"curve":{"serializedVersion":"2","m_Curve":[{"serializedVersion":"3","time":0.0,"value":1.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0},{"serializedVersion":"3","time":1.0,"value":0.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0}],"m_PreInfinity":2,"m_PostInfinity":2,"m_RotationOrder":4},"offset":{"x":0.0,"y":0.0},"blendMode":0,"level":1.0,"edgeFadeStart":0.75,"edgeFadeSize":1.0,"ribbonSide":2,"secondaryColor":{"r":0.0,"g":0.0,"b":0.0,"a":1.0},"ribbonLeftTone":0,"ribbonRightTone":1,"ribbonLeftOffset":0.0,"ribbonRightOffset":0.0,"stitchRows":0,"stitchThreadSize":0.012000000104308129,"stitchLength":0.07999999821186066,"stitchInset":0.05999999865889549,"texture1":{"instanceID":0},"texture2":{"instanceID":0},"textureTiling1":{"x":1.0,"y":1.0},"textureTiling2":{"x":1.0,"y":1.0},"textureOffset1":{"x":0.0,"y":0.0},"textureOffset2":{"x":0.0,"y":0.0},"textureRotation1":0.0,"textureRotation2":0.0,"textureOpacity1":1.0,"textureOpacity2":1.0,"secondaryBlendMode":0,"saturation":1.0,"brightness":0.0,"contrast":0.0,"hue":0.0},{"id":"de4a359743594bdca2095bf04ea19a8d","kind":7,"enabled":false,"channel":0,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"width":4.0,"smoothness":0.3499999940395355,"curve":{"serializedVersion":"2","m_Curve":[{"serializedVersion":"3","time":0.0,"value":1.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0},{"serializedVersion":"3","time":1.0,"value":0.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0}],"m_PreInfinity":2,"m_PostInfinity":2,"m_RotationOrder":4},"offset":{"x":0.0,"y":0.0},"blendMode":0,"level":0.6000000238418579,"edgeFadeStart":0.75,"edgeFadeSize":1.0,"ribbonSide":2,"secondaryColor":{"r":0.0,"g":0.0,"b":0.0,"a":1.0},"ribbonLeftTone":0,"ribbonRightTone":1,"ribbonLeftOffset":0.0,"ribbonRightOffset":0.0,"stitchRows":0,"stitchThreadSize":0.012000000104308129,"stitchLength":0.07999999821186066,"stitchInset":0.05999999865889549,"texture1":{"instanceID":0},"texture2":{"instanceID":0},"textureTiling1":{"x":1.0,"y":1.0},"textureTiling2":{"x":1.0,"y":1.0},"textureOffset1":{"x":0.0,"y":0.0},"textureOffset2":{"x":0.0,"y":0.0},"textureRotation1":0.0,"textureRotation2":0.0,"textureOpacity1":1.0,"textureOpacity2":1.0,"secondaryBlendMode":0,"saturation":1.0,"brightness":0.0,"contrast":0.0,"hue":0.0},{"id":"73a4256ec22f4713be3eb39fd8dca7aa","kind":8,"enabled":false,"channel":0,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"width":8.0,"smoothness":0.25,"curve":{"serializedVersion":"2","m_Curve":[{"serializedVersion":"3","time":0.0,"value":1.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0},{"serializedVersion":"3","time":1.0,"value":0.0,"inSlope":0.0,"outSlope":0.0,"tangentMode":0,"weightedMode":0,"inWeight":0.0,"outWeight":0.0}],"m_PreInfinity":2,"m_PostInfinity":2,"m_RotationOrder":4},"offset":{"x":0.0,"y":0.0},"blendMode":0,"level":1.0,"edgeFadeStart":0.75,"edgeFadeSize":1.0,"ribbonSide":2,"secondaryColor":{"r":0.0,"g":0.0,"b":0.0,"a":1.0},"ribbonLeftTone":0,"ribbonRightTone":1,"ribbonLeftOffset":0.0,"ribbonRightOffset":0.0,"stitchRows":0,"stitchThreadSize":0.012000000104308129,"stitchLength":0.07999999821186066,"stitchInset":0.05999999865889549,"texture1":{"instanceID":0},"texture2":{"instanceID":0},"textureTiling1":{"x":1.0,"y":1.0},"textureTiling2":{"x":1.0,"y":1.0},"textureOffset1":{"x":0.0,"y":0.0},"textureOffset2":{"x":0.0,"y":0.0},"textureRotation1":0.0,"textureRotation2":0.0,"textureOpacity1":1.0,"textureOpacity2":1.0,"secondaryBlendMode":0,"saturation":1.0,"brightness":0.0,"contrast":0.0,"hue":0.0}]},"isSplineLayer":false,"spline":{"name":"Spline","worldSpace":true,"worldCurveVersion":0,"closed":false,"useBezier":true,"showControls":true,"smoothHandles":true,"worldPoints":[],"uvPoints":[],"worldInControls":[],"worldOutControls":[],"uvInControls":[],"uvOutControls":[],"surfaceIndices":[],"triangleIndices":[],"worldNormals":[],"pressures":[],"widths":[],"flows":[],"rolls":[],"colors":[],"offsets":[],"tangentModes":[],"anchors":[]}}]}],"exportedTexturePaths":[],"exportRecords":[],"pluginProfiles":[{"pluginId":"com.uma.texturepaint.noise-brush","parameters":{"values":[{"id":"frequency","number":24.0,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"minimum","number":0.15000000596046449,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}}]}},{"pluginId":"com.uma.texturepaint.agify","parameters":{"values":[{"id":"projection","number":1.0,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"textureScale","number":4.0,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"seed","number":173.0,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"curvatureContrast","number":2.5,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"normalCurvature","number":1.0,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"aoInfluence","number":0.800000011920929,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"breakup","number":0.550000011920929,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"breakupScale","number":28.0,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"dirtAmount","number":0.699999988079071,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"dirtColor","number":0.0,"boolean":false,"color":{"r":0.1599999964237213,"g":0.10499999672174454,"b":0.054999999701976779,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"dirtTexture","number":0.0,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"dirtMask","number":0.0,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"dirtRoughness","number":0.8799999952316284,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"dirtAO","number":0.44999998807907107,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"dirtHeight","number":0.04500000178813934,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"wearAmount","number":0.550000011920929,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"wearColor","number":0.0,"boolean":false,"color":{"r":0.5799999833106995,"g":0.5400000214576721,"b":0.46000000834465029,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"wearTexture","number":0.0,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"wearMask","number":0.0,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"wearRoughness","number":0.10400000214576721,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"exposedMetallic","number":0.2709999978542328,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"wearDepth","number":0.09300000220537186,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}}]}},{"pluginId":"com.uma.texturepaint.ao-variation","parameters":{"values":[{"id":"strength","number":0.25,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}},{"id":"frequency","number":80.0,"boolean":false,"color":{"r":1.0,"g":1.0,"b":1.0,"a":1.0},"text":"","texture":{"instanceID":0}}]}}],"workspaceLeftWidth":238.0,"workspaceRightWidth":318.0,"workspaceShelfHeight":178.0,"workspaceShowToolRail":true,"workspaceShowTargets":true,"workspaceShowLayers":true,"workspaceShowProperties":true,"workspaceShowAssetShelf":true,"workspaceShowUV":true,"workspaceLeftTab":0,"workspaceRightTab":0,"workspaceUVPan":{"x":0.0,"y":0.0},"workspaceUVZoom":1.0,"channelSolo":false,"previewBefore":false,"uvPreviewBefore":false,"layerMaskMode":false,"soloLayerMask":false,"layerMaskPaintValue":1.0,"isolateSelectedSlots":false,"wireframe":false,"assetShelfSearch":"","assetShelfFolder":"All","assetShelfFavoritesOnly":false,"assetShelfRecentOnly":false,"favoriteBrushGuids":[],"recentBrushGuids":[],"brushOrderGuids":["e47f6fe16e72447e8f40e8d7cf5c4957","0d9ef7f2f01e41d6a46f74ea1b928d4e","047258a7333e2064e846914960cf8759","95e99a97f4476ff49924aeb03e56a98d","73e057114bb1fec4aafdce7a9bef04ae","a497e07f5227b204d971be4d9c92a950","cdcd33cb01e95a44e9ca8f3bdac5f48b","314956fe3da63cf44bee8df9d8acab26","afdf45d668fc73e44bfde1346f0ea3b6","1b047bceb989cb943a8c5d17e9781005","654d48b86ae2f8c4b96f01a4f766e142","e8792ab31d1816c45bc4b25494795120","202657143981b5e44aff183560c567f4","8882606417193f549a830d42002ca12b","e5c836a1cc4d82340b7a1b149822f04c","ccd3c01984803bc43ac9f11a912abefc","32223f0718da0cc40ae21abf3b6bfa96","231b576cfd00d404497beb3bb2e86117","609255037f1c11541bd29cc5e5f04721","487507ca4a8736b42a2a78886722f509","cd6b9daafcefd014eb5b658e75fd8f38","945f83f6be079c74093bbec5b9b2bc40","e843edb8a97852a4d95c52866d1a5391","a4b39eb5278d7b44b9056da0fe940179","4228aa9fb48bd9a4da00cf0631299d3c","c8b03ee59f761ce4198aa9e5d2b4cc01","a86b78a828f26d04fb6a5d78033131b8","1e60ab74a2c85be4e934c8ea795da2ca","86d3f8dda853b5444a55e08d0eab2f02","d1cdae7a9451a2d4aaba543261459468","9d353def1067695449c41cd5ca0c6bb7","62b7721672dadcc4cb0cf48f42ab6f40","1613b0c1879f78e44b91757f4a6c343e","b26f9077f3e1bad499147e55bc15a40b","1b2e679aaad8ea3439d72e8518268d44","2b3e61960a7a8f447a3e8c97ff3bbec2","d429a0bdc9e7ce843b71c52a4883fa0e","b5b92e8ece9b9714aa0039ae12900f85","188d3f1931e3f444ab6fdb608f46566c","7fc330a89f5ea4b4aabc5b6611dfbc4c","f768b62e6d0491144836cea54ed4dc3a","6c8c657ed87f45b4ab8d051b1009bfbc","4a6a4d5bbb869a945a5cfd3abdcb0ffe","e5b0ee00956a017449c94145dbb7f481","a172c13f4c5b49d47b47ac6c3d80b73d","68c6f4d861668e14499c772ee99ddd2a","0adf5e981f927c8439ae6d2e91bb0c4a","6ba6dd4ba2181154095afbbfbfce140c","f5627d7e2e4b39f4f97163532bf1f288","ad9af96222e27844baa9cd2b26d3a6ee"],"collapsedLayerGroupIds":[],"collapsedPropertySectionIds":[]}'
+  surfaces:
+  - stableId: 1ec936f400503d8b38e2cbd8a1da54ae
+    materialName: UMA3_Lit_Opaque(Metal)
+    umaMaterialGuid: 9d92d05e8b35694438ad80df5c4eb7b4
+    meshSignature: 56F77DFC062DD80B
+    topologySignature: A8A4B267EC31D45E
+    uvSignature: B06F9F4CCD33CEC3
+    materialSignature: 8a07d62fc5b814926ca68702dab35aef
+    orphaned: 0
+    orphanReason: 
+    slotNames:
+    - F_ChallengerBoots_slot
+    fallbackRendererIndex: 0
+    fallbackSubmeshIndex: 0
+    activeLayer: 0
+    normalControlStrength: 2
+    normalControlRadius: 1
+    normalControlInvert: 0
+    baseChannels:
+    - channel: 0
+      materialProperty: _BaseMap
+      sourceKeyword: 
+      umaChannelIndex: 0
+      renderTextureFormat: 0
+      sRGB: 1
+      pixels:
+        width: 512
+        height: 512
+        textureFormat: 4
+        linear: 1
+        uncompressedByteCount: 1048576
+        storageKey: 1ec936f400503d8b38e2cbd8a1da54ae/base/Albedo
+        checksum: df215081dd7b3d383ab30cc1ec4caa93aa9689923fc84369e765f38f809f9966
+        recoveryBlobKey: 
+        dataAsset: {fileID: 4900000, guid: ec2c531a870f0654f8187054f812e8be, type: 3}
+        compressedBytes: 
+    - channel: 1
+      materialProperty: _BumpMap
+      sourceKeyword: 
+      umaChannelIndex: 1
+      renderTextureFormat: 0
+      sRGB: 0
+      pixels:
+        width: 512
+        height: 512
+        textureFormat: 4
+        linear: 1
+        uncompressedByteCount: 1048576
+        storageKey: 1ec936f400503d8b38e2cbd8a1da54ae/base/Normal
+        checksum: e00e1a29eef84e0a752496761c1f8974e2a3d25c281c3fea1320bc57bceb6977
+        recoveryBlobKey: 
+        dataAsset: {fileID: 4900000, guid: 13b532b0f84bdf943b7e97866f10e470, type: 3}
+        compressedBytes: 
+    - channel: 2
+      materialProperty: _MetallicGlossMap
+      sourceKeyword: 
+      umaChannelIndex: 2
+      renderTextureFormat: 0
+      sRGB: 0
+      pixels:
+        width: 512
+        height: 512
+        textureFormat: 4
+        linear: 1
+        uncompressedByteCount: 1048576
+        storageKey: 1ec936f400503d8b38e2cbd8a1da54ae/base/Metallic
+        checksum: 360d4f239911b9bd87e9fc5fc99dd0c16dee748997ad9c36cd519fbd1dfdd98f
+        recoveryBlobKey: 
+        dataAsset: {fileID: 4900000, guid: a74d70a8fcba8b340a088c81b385c140, type: 3}
+        compressedBytes: 
+    - channel: 3
+      materialProperty: _MetallicGlossMap
+      sourceKeyword: 
+      umaChannelIndex: 2
+      renderTextureFormat: 0
+      sRGB: 0
+      pixels:
+        width: 512
+        height: 512
+        textureFormat: 4
+        linear: 1
+        uncompressedByteCount: 1048576
+        storageKey: 1ec936f400503d8b38e2cbd8a1da54ae/base/Roughness
+        checksum: ba15ae80cbfef9602ef8bfc6db980d304a45a692c793349108e08a4f3097907a
+        recoveryBlobKey: 
+        dataAsset: {fileID: 4900000, guid: 4cf4daaeac4c16e4482f33f0545d76e1, type: 3}
+        compressedBytes: 
+    - channel: 10
+      materialProperty: 
+      sourceKeyword: 
+      umaChannelIndex: -1
+      renderTextureFormat: 2
+      sRGB: 0
+      pixels:
+        width: 512
+        height: 512
+        textureFormat: 17
+        linear: 1
+        uncompressedByteCount: 2097152
+        storageKey: 1ec936f400503d8b38e2cbd8a1da54ae/base/NormalControl
+        checksum: c6ac5b37eaff87bbbed48757107567bd536f29c3b4da4095877b54ae0788c7fd
+        recoveryBlobKey: 
+        dataAsset: {fileID: 4900000, guid: d5156ac7f0e30d944986197e2cc245c5, type: 3}
+        compressedBytes: 
+    baseStrokes: []
+    layers:
+    - id: eaae0f3eaa1542e6b7e544c1aa49d0b9
+      logicalLayerId: 842c6b1693424a7bb97a8e80188bff82
+      paintTargetId: slot:F_ChallengerBoots_slot
+      parentId: 
+      name: Paint Layer 2
+      kind: 0
+      visible: 1
+      opacity: 1
+      blendMode: 0
+      effects:
+        stack:
+        - id: 660bff0376164d54ada431b916e05653
+          kind: 2
+          enabled: 0
+          channel: 0
+          color: {r: 0, g: 0, b: 0, a: 0.75}
+          width: 8
+          smoothness: 0.25
+          curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 1
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          offset: {x: 0, y: 0}
+          blendMode: 0
+          level: 1
+          edgeFadeStart: 0.75
+          edgeFadeSize: 1
+          ribbonSide: 2
+          secondaryColor: {r: 0, g: 0, b: 0, a: 1}
+          ribbonLeftTone: 0
+          ribbonRightTone: 1
+          ribbonLeftOffset: 0
+          ribbonRightOffset: 0
+          stitchRows: 0
+          stitchThreadSize: 0.012
+          stitchLength: 0.08
+          stitchInset: 0.06
+          texture1: {fileID: 0}
+          texture2: {fileID: 0}
+          textureTiling1: {x: 1, y: 1}
+          textureTiling2: {x: 1, y: 1}
+          textureOffset1: {x: 0, y: 0}
+          textureOffset2: {x: 0, y: 0}
+          textureRotation1: 0
+          textureRotation2: 0
+          textureOpacity1: 1
+          textureOpacity2: 1
+          secondaryBlendMode: 0
+          saturation: 1
+          brightness: 0
+          contrast: 0
+          hue: 0
+        - id: 44eac6af69644650b2c855bb7addb15e
+          kind: 4
+          enabled: 0
+          channel: 0
+          color: {r: 1, g: 1, b: 1, a: 1}
+          width: 8
+          smoothness: 0.25
+          curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 1
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          offset: {x: 0, y: 0}
+          blendMode: 0
+          level: 1
+          edgeFadeStart: 0.75
+          edgeFadeSize: 1
+          ribbonSide: 2
+          secondaryColor: {r: 0, g: 0, b: 0, a: 1}
+          ribbonLeftTone: 0
+          ribbonRightTone: 1
+          ribbonLeftOffset: 0
+          ribbonRightOffset: 0
+          stitchRows: 0
+          stitchThreadSize: 0.012
+          stitchLength: 0.08
+          stitchInset: 0.06
+          texture1: {fileID: 0}
+          texture2: {fileID: 0}
+          textureTiling1: {x: 1, y: 1}
+          textureTiling2: {x: 1, y: 1}
+          textureOffset1: {x: 0, y: 0}
+          textureOffset2: {x: 0, y: 0}
+          textureRotation1: 0
+          textureRotation2: 0
+          textureOpacity1: 1
+          textureOpacity2: 1
+          secondaryBlendMode: 0
+          saturation: 1
+          brightness: 0
+          contrast: 0
+          hue: 0
+        - id: 8e4417b4fc324e52ad36c88b8f97bfa2
+          kind: 0
+          enabled: 0
+          channel: 0
+          color: {r: 0, g: 0, b: 0, a: 1}
+          width: 2
+          smoothness: 0.25
+          curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 1
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          offset: {x: 0, y: 0}
+          blendMode: 0
+          level: 1
+          edgeFadeStart: 0.75
+          edgeFadeSize: 1
+          ribbonSide: 2
+          secondaryColor: {r: 0, g: 0, b: 0, a: 1}
+          ribbonLeftTone: 0
+          ribbonRightTone: 1
+          ribbonLeftOffset: 0
+          ribbonRightOffset: 0
+          stitchRows: 0
+          stitchThreadSize: 0.012
+          stitchLength: 0.08
+          stitchInset: 0.06
+          texture1: {fileID: 0}
+          texture2: {fileID: 0}
+          textureTiling1: {x: 1, y: 1}
+          textureTiling2: {x: 1, y: 1}
+          textureOffset1: {x: 0, y: 0}
+          textureOffset2: {x: 0, y: 0}
+          textureRotation1: 0
+          textureRotation2: 0
+          textureOpacity1: 1
+          textureOpacity2: 1
+          secondaryBlendMode: 0
+          saturation: 1
+          brightness: 0
+          contrast: 0
+          hue: 0
+        - id: 33a1d05354994d59b69dca0733703569
+          kind: 1
+          enabled: 0
+          channel: 0
+          color: {r: 0, g: 0, b: 0, a: 0.75}
+          width: 8
+          smoothness: 0.25
+          curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 1
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          offset: {x: 0, y: 0}
+          blendMode: 0
+          level: 1
+          edgeFadeStart: 0.75
+          edgeFadeSize: 1
+          ribbonSide: 2
+          secondaryColor: {r: 0, g: 0, b: 0, a: 1}
+          ribbonLeftTone: 0
+          ribbonRightTone: 1
+          ribbonLeftOffset: 0
+          ribbonRightOffset: 0
+          stitchRows: 0
+          stitchThreadSize: 0.012
+          stitchLength: 0.08
+          stitchInset: 0.06
+          texture1: {fileID: 0}
+          texture2: {fileID: 0}
+          textureTiling1: {x: 1, y: 1}
+          textureTiling2: {x: 1, y: 1}
+          textureOffset1: {x: 0, y: 0}
+          textureOffset2: {x: 0, y: 0}
+          textureRotation1: 0
+          textureRotation2: 0
+          textureOpacity1: 1
+          textureOpacity2: 1
+          secondaryBlendMode: 0
+          saturation: 1
+          brightness: 0
+          contrast: 0
+          hue: 0
+        - id: 19ad6c37a6574555950555c813d1b5eb
+          kind: 3
+          enabled: 0
+          channel: 0
+          color: {r: 1, g: 1, b: 1, a: 1}
+          width: 8
+          smoothness: 0.25
+          curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 1
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          offset: {x: 0, y: 0}
+          blendMode: 0
+          level: 1
+          edgeFadeStart: 0.75
+          edgeFadeSize: 1
+          ribbonSide: 2
+          secondaryColor: {r: 0, g: 0, b: 0, a: 1}
+          ribbonLeftTone: 0
+          ribbonRightTone: 1
+          ribbonLeftOffset: 0
+          ribbonRightOffset: 0
+          stitchRows: 0
+          stitchThreadSize: 0.012
+          stitchLength: 0.08
+          stitchInset: 0.06
+          texture1: {fileID: 0}
+          texture2: {fileID: 0}
+          textureTiling1: {x: 1, y: 1}
+          textureTiling2: {x: 1, y: 1}
+          textureOffset1: {x: 0, y: 0}
+          textureOffset2: {x: 0, y: 0}
+          textureRotation1: 0
+          textureRotation2: 0
+          textureOpacity1: 1
+          textureOpacity2: 1
+          secondaryBlendMode: 0
+          saturation: 1
+          brightness: 0
+          contrast: 0
+          hue: 0
+        - id: 7a94ecda8e1e4cd4a158c3f9c841ead6
+          kind: 5
+          enabled: 0
+          channel: 0
+          color: {r: 1, g: 1, b: 1, a: 1}
+          width: 1
+          smoothness: 0.25
+          curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 1
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          offset: {x: 0, y: 0}
+          blendMode: 0
+          level: 1
+          edgeFadeStart: 0.75
+          edgeFadeSize: 1
+          ribbonSide: 2
+          secondaryColor: {r: 0, g: 0, b: 0, a: 1}
+          ribbonLeftTone: 0
+          ribbonRightTone: 1
+          ribbonLeftOffset: 0
+          ribbonRightOffset: 0
+          stitchRows: 0
+          stitchThreadSize: 0.012
+          stitchLength: 0.08
+          stitchInset: 0.06
+          texture1: {fileID: 0}
+          texture2: {fileID: 0}
+          textureTiling1: {x: 1, y: 1}
+          textureTiling2: {x: 1, y: 1}
+          textureOffset1: {x: 0, y: 0}
+          textureOffset2: {x: 0, y: 0}
+          textureRotation1: 0
+          textureRotation2: 0
+          textureOpacity1: 1
+          textureOpacity2: 1
+          secondaryBlendMode: 0
+          saturation: 1
+          brightness: 0
+          contrast: 0
+          hue: 0
+        - id: eea74c6138214256805331a336a22653
+          kind: 9
+          enabled: 0
+          channel: 0
+          color: {r: 1, g: 1, b: 1, a: 1}
+          width: 8
+          smoothness: 0.25
+          curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 1
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          offset: {x: 0, y: 0}
+          blendMode: 0
+          level: 1
+          edgeFadeStart: 0.75
+          edgeFadeSize: 1
+          ribbonSide: 2
+          secondaryColor: {r: 1, g: 1, b: 1, a: 1}
+          ribbonLeftTone: 0
+          ribbonRightTone: 1
+          ribbonLeftOffset: 0
+          ribbonRightOffset: 0
+          stitchRows: 0
+          stitchThreadSize: 0.012
+          stitchLength: 0.08
+          stitchInset: 0.06
+          texture1: {fileID: 0}
+          texture2: {fileID: 0}
+          textureTiling1: {x: 1, y: 1}
+          textureTiling2: {x: 1, y: 1}
+          textureOffset1: {x: 0, y: 0}
+          textureOffset2: {x: 0, y: 0}
+          textureRotation1: 0
+          textureRotation2: 0
+          textureOpacity1: 1
+          textureOpacity2: 1
+          secondaryBlendMode: 0
+          saturation: 1
+          brightness: 0
+          contrast: 0
+          hue: 0
+        - id: 20273fa5beaa4f7987894c4a2a93256f
+          kind: 10
+          enabled: 0
+          channel: 0
+          color: {r: 0, g: 0, b: 0, a: 1}
+          width: 8
+          smoothness: 0.25
+          curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 1
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          offset: {x: 0, y: 0}
+          blendMode: 0
+          level: 1
+          edgeFadeStart: 0.75
+          edgeFadeSize: 1
+          ribbonSide: 2
+          secondaryColor: {r: 0, g: 0, b: 0, a: 1}
+          ribbonLeftTone: 0
+          ribbonRightTone: 1
+          ribbonLeftOffset: 0
+          ribbonRightOffset: 0
+          stitchRows: 0
+          stitchThreadSize: 0.012
+          stitchLength: 0.08
+          stitchInset: 0.06
+          texture1: {fileID: 0}
+          texture2: {fileID: 0}
+          textureTiling1: {x: 1, y: 1}
+          textureTiling2: {x: 1, y: 1}
+          textureOffset1: {x: 0, y: 0}
+          textureOffset2: {x: 0, y: 0}
+          textureRotation1: 0
+          textureRotation2: 0
+          textureOpacity1: 1
+          textureOpacity2: 1
+          secondaryBlendMode: 0
+          saturation: 1
+          brightness: 0
+          contrast: 0
+          hue: 0
+        - id: c1e26ac2e8b342419df7936072e6f8fb
+          kind: 6
+          enabled: 0
+          channel: 0
+          color: {r: 0, g: 0, b: 0, a: 1}
+          width: 8
+          smoothness: 0.25
+          curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 1
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          offset: {x: 0, y: 0}
+          blendMode: 0
+          level: 1
+          edgeFadeStart: 0.75
+          edgeFadeSize: 1
+          ribbonSide: 2
+          secondaryColor: {r: 0, g: 0, b: 0, a: 1}
+          ribbonLeftTone: 0
+          ribbonRightTone: 1
+          ribbonLeftOffset: 0
+          ribbonRightOffset: 0
+          stitchRows: 0
+          stitchThreadSize: 0.012
+          stitchLength: 0.08
+          stitchInset: 0.06
+          texture1: {fileID: 0}
+          texture2: {fileID: 0}
+          textureTiling1: {x: 1, y: 1}
+          textureTiling2: {x: 1, y: 1}
+          textureOffset1: {x: 0, y: 0}
+          textureOffset2: {x: 0, y: 0}
+          textureRotation1: 0
+          textureRotation2: 0
+          textureOpacity1: 1
+          textureOpacity2: 1
+          secondaryBlendMode: 0
+          saturation: 1
+          brightness: 0
+          contrast: 0
+          hue: 0
+        - id: de4a359743594bdca2095bf04ea19a8d
+          kind: 7
+          enabled: 0
+          channel: 0
+          color: {r: 1, g: 1, b: 1, a: 1}
+          width: 4
+          smoothness: 0.35
+          curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 1
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          offset: {x: 0, y: 0}
+          blendMode: 0
+          level: 0.6
+          edgeFadeStart: 0.75
+          edgeFadeSize: 1
+          ribbonSide: 2
+          secondaryColor: {r: 0, g: 0, b: 0, a: 1}
+          ribbonLeftTone: 0
+          ribbonRightTone: 1
+          ribbonLeftOffset: 0
+          ribbonRightOffset: 0
+          stitchRows: 0
+          stitchThreadSize: 0.012
+          stitchLength: 0.08
+          stitchInset: 0.06
+          texture1: {fileID: 0}
+          texture2: {fileID: 0}
+          textureTiling1: {x: 1, y: 1}
+          textureTiling2: {x: 1, y: 1}
+          textureOffset1: {x: 0, y: 0}
+          textureOffset2: {x: 0, y: 0}
+          textureRotation1: 0
+          textureRotation2: 0
+          textureOpacity1: 1
+          textureOpacity2: 1
+          secondaryBlendMode: 0
+          saturation: 1
+          brightness: 0
+          contrast: 0
+          hue: 0
+        - id: 73a4256ec22f4713be3eb39fd8dca7aa
+          kind: 8
+          enabled: 0
+          channel: 0
+          color: {r: 1, g: 1, b: 1, a: 1}
+          width: 8
+          smoothness: 0.25
+          curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 1
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          offset: {x: 0, y: 0}
+          blendMode: 0
+          level: 1
+          edgeFadeStart: 0.75
+          edgeFadeSize: 1
+          ribbonSide: 2
+          secondaryColor: {r: 0, g: 0, b: 0, a: 1}
+          ribbonLeftTone: 0
+          ribbonRightTone: 1
+          ribbonLeftOffset: 0
+          ribbonRightOffset: 0
+          stitchRows: 0
+          stitchThreadSize: 0.012
+          stitchLength: 0.08
+          stitchInset: 0.06
+          texture1: {fileID: 0}
+          texture2: {fileID: 0}
+          textureTiling1: {x: 1, y: 1}
+          textureTiling2: {x: 1, y: 1}
+          textureOffset1: {x: 0, y: 0}
+          textureOffset2: {x: 0, y: 0}
+          textureRotation1: 0
+          textureRotation2: 0
+          textureOpacity1: 1
+          textureOpacity2: 1
+          secondaryBlendMode: 0
+          saturation: 1
+          brightness: 0
+          contrast: 0
+          hue: 0
+      fillChannel: 0
+      fillColor: {r: 1, g: 1, b: 1, a: 1}
+      fillSettings:
+        generatorRevision: 0
+        source: 2
+        sourceTexture: {fileID: 0}
+        sourceSprite: {fileID: 0}
+        sourceOverlay: {fileID: 0}
+        invert: 0
+        color: {r: 1, g: 1, b: 1, a: 1}
+        normalConvention: 0
+        projection: 0
+        tiling: {x: 1, y: 1}
+        offset: {x: 0, y: 0}
+        rotation: 0
+        useFirstChannelTransform: 0
+        triplanarBlend: 1
+        blendOffset: 0
+        blendSharpness: 4
+      paintSettings:
+        tool: 8
+        channel: 0
+        source: 2
+        destination: 1
+        brush: {fileID: 0}
+        brushShape: 0
+        brushSize: 0.05
+        brushHardness: 0.75
+        brushFlow: 1
+        brushSpacing: 0.2
+        brushRotation: 0
+        brushBlendMode: 0
+        brushMirrorStroke: 0
+        brushAlignToStroke: 0
+        brushStamp: {fileID: 0}
+        brushStampSprite: {fileID: 0}
+        brushRandomizationVersion: 1
+        brushRandomRotation: 0
+        brushRandomSizeVariation: 0
+        brushRandomSizeShrink: 0.3
+        brushRandomSizeGrow: 0.3
+        brushSplatter: 0
+        brushSplatterDistance: 1
+        brushRandomStrength: 0
+        brushFade: 0
+        brushTaper: 0
+        brushFadeTaperLength: 0
+        sourceTexture: {fileID: 0}
+        sourceSprite: {fileID: 0}
+        sourceOverlay: {fileID: 0}
+        color: {r: 1, g: 1, b: 1, a: 1}
+        normalConvention: 0
+        strength: 1
+        limitStrokeCoverage: 0
+        mirrorX: 0
+        stabilization: 0
+        directionSmoothing: 0.35
+        projectionDepth: 0.5
+        normalAngleLimit: 90
+        paintBackfaces: 0
+        pressureAffectsFlow: 1
+        pressureAffectsSize: 0
+      spline:
+        name: Spline
+        worldSpace: 1
+        worldCurveVersion: 0
+        closed: 0
+        useBezier: 1
+        showControls: 1
+        smoothHandles: 1
+        worldPoints: []
+        uvPoints: []
+        worldInControls: []
+        worldOutControls: []
+        uvInControls: []
+        uvOutControls: []
+        surfaceIndices: 
+        triangleIndices: 
+        worldNormals: []
+        pressures: []
+        widths: []
+        flows: []
+        rolls: []
+        colors: []
+        offsets: []
+        tangentModes: 
+        anchors: []
+      splineSettings:
+        tool: 0
+        channel: 0
+        source: 2
+        destination: 1
+        brush: {fileID: 0}
+        brushShape: 0
+        brushSize: 0.05
+        brushHardness: 0.7
+        brushFlow: 1
+        brushSpacing: 0.2
+        brushRotation: 0
+        brushBlendMode: 0
+        brushMirrorStroke: 0
+        brushAlignToStroke: 0
+        brushStamp: {fileID: 0}
+        brushStampSprite: {fileID: 0}
+        brushRandomizationVersion: 1
+        brushRandomRotation: 0
+        brushRandomSizeVariation: 0
+        brushRandomSizeShrink: 0.3
+        brushRandomSizeGrow: 0.3
+        brushSplatter: 0
+        brushSplatterDistance: 1
+        brushRandomStrength: 0
+        brushFade: 0
+        brushTaper: 0
+        brushFadeTaperLength: 0
+        sourceTexture: {fileID: 0}
+        sourceSprite: {fileID: 0}
+        ribbonBeginningTexture: {fileID: 0}
+        ribbonBeginningSprite: {fileID: 0}
+        ribbonEndTexture: {fileID: 0}
+        ribbonEndSprite: {fileID: 0}
+        sourceOverlay: {fileID: 0}
+        color: {r: 1, g: 1, b: 1, a: 1}
+        normalConvention: 0
+        strength: 1
+        limitStrokeCoverage: 0
+        mirrorX: 0
+        stabilization: 0
+        directionSmoothing: 0.35
+        projectionDepth: 0.5
+        normalAngleLimit: 90
+        paintBackfaces: 0
+        pressureAffectsFlow: 1
+        pressureAffectsSize: 0
+        pathMode: 2
+        orientation: 0
+        startCap: 0
+        endCap: 0
+        radialSymmetry: 1
+        symmetryAxis: {x: 0, y: 1, z: 0}
+      pluginId: 
+      pluginVersion: 
+      pluginParametersJson: 
+      proceduralGroupKey: 
+      hasMask: 0
+      maskBaseValue: 1
+      maskEffects:
+        noise:
+          enabled: 0
+          seed: 0
+          tiling: {x: 4, y: 4}
+          offset: {x: 0, y: 0}
+          octaves: 4
+          balance: 0.5
+          contrast: 1
+          invert: 0
+          opacity: 1
+          combine: 1
+        textureOverlay:
+          enabled: 0
+          texture: {fileID: 0}
+          sourceChannel: 0
+          tiling: {x: 1, y: 1}
+          offset: {x: 0, y: 0}
+          rotation: 0
+          invert: 0
+          opacity: 1
+          combine: 1
+      maskSourceSettings:
+        source: 2
+        sourceTexture: {fileID: 0}
+        sourceSprite: {fileID: 0}
+        sourceOverlay: {fileID: 0}
+        color: {r: 1, g: 1, b: 1, a: 1}
+        normalConvention: 0
+        invert: 0
+        tiling: {x: 1, y: 1}
+        offset: {x: 0, y: 0}
+        rotation: 0
+        projection: 0
+        triplanarBlend: 1
+        blendOffset: 0
+        blendSharpness: 4
+      maskSourceChannel: 0
+      maskPixels:
+        width: 0
+        height: 0
+        textureFormat: 4
+        linear: 1
+        uncompressedByteCount: 0
+        storageKey: 
+        checksum: 
+        recoveryBlobKey: 
+        dataAsset: {fileID: 0}
+        compressedBytes: 
+      channels:
+      - channel: 0
+        settings:
+          channel: 0
+          enabled: 1
+          locked: 0
+          contribution: 1
+          opacity: 1
+          blendMode: 0
+          hasNormalControlStrength: 0
+          normalControlStrength: 2
+          sourceSettings:
+            source: 2
+            sourceTexture: {fileID: 0}
+            sourceSprite: {fileID: 0}
+            sourceOverlay: {fileID: 0}
+            color: {r: 1, g: 1, b: 1, a: 1}
+            normalConvention: 0
+            invert: 0
+            tiling: {x: 1, y: 1}
+            offset: {x: 0, y: 0}
+            rotation: 0
+            projection: 0
+            triplanarBlend: 1
+            blendOffset: 0
+            blendSharpness: 4
+        hasSourceSettings: 1
+        source: 2
+        sourceTexture: {fileID: 0}
+        sourceSprite: {fileID: 0}
+        sourceOverlay: {fileID: 0}
+        sourceColor: {r: 1, g: 1, b: 1, a: 1}
+        sourceNormalConvention: 0
+        sourceInvert: 0
+        sourceTiling: {x: 1, y: 1}
+        sourceOffset: {x: 0, y: 0}
+        sourceRotation: 0
+        sourceProjection: 0
+        sourceTriplanarBlend: 1
+        sourceBlendOffset: 0
+        sourceBlendSharpness: 4
+        pixels:
+          width: 512
+          height: 512
+          textureFormat: 4
+          linear: 1
+          uncompressedByteCount: 1048576
+          storageKey: 1ec936f400503d8b38e2cbd8a1da54ae/layer/eaae0f3eaa1542e6b7e544c1aa49d0b9/Albedo
+          checksum: 8d22b086820b0896bdcb33cf965ebc275cb0b5f0b4c44a364aa4144c015f9f7b
+          recoveryBlobKey: 
+          dataAsset: {fileID: 4900000, guid: 59b36704072208b4cbbb66a27d421cb8, type: 3}
+          compressedBytes: 
+      strokes:
+      - id: 9f313494293e4aa8ad9313c757763c6b
+        createdUtc: 2026-08-09T03:31:32.5500629Z
+        historyGroupKey: texture-paint-target-stroke:slot:F_ChallengerBoots_slot:0bab5c25a7514407aa69f56f2f5c8276
+        tool: 8
+        channel: 0
+        directUV: 0
+        samples:
+        - surfaceId: 
+          worldPosition: {x: 0.7691022, y: 0.3514804, z: 0}
+          previousWorldPosition: {x: 0.7691022, y: 0.3514804, z: 0}
+          worldNormal: {x: 0, y: 0, z: 1}
+          direction: {x: 0, y: 0, z: 0}
+          projectionDirection: {x: 0, y: 0, z: -1}
+          uv: {x: 0.7691022, y: 0.3514804}
+          previousUV: {x: 0.7691022, y: 0.3514804}
+          barycentric: {x: 0, y: 0, z: 0}
+          surfaceIndex: 0
+          triangleIndex: -1
+          uvIsland: -1
+          slotName: 
+          pressure: 1
+          sizeMultiplier: 1
+          flowMultiplier: 0.67884004
+          time: 34287.676
+          rotation: 0
+          surfaceOffset: 0
+          footprintScale: {x: 1, y: 1}
+          sourceUVScale: {x: 1, y: 1}
+          sourceUVOffset: {x: 0, y: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          hasColor: 1
+        - surfaceId: 
+          worldPosition: {x: 0.7787621, y: 0.35405153, z: 0}
+          previousWorldPosition: {x: 0.7691022, y: 0.3514804, z: 0}
+          worldNormal: {x: 0, y: 0, z: 1}
+          direction: {x: 0.9663552, y: 0.25721115, z: 0}
+          projectionDirection: {x: 0, y: 0, z: -1}
+          uv: {x: 0.7787621, y: 0.35405153}
+          previousUV: {x: 0.775788, y: 0.35339063}
+          barycentric: {x: 0, y: 0, z: 0}
+          surfaceIndex: 0
+          triangleIndex: -1
+          uvIsland: -1
+          slotName: 
+          pressure: 1
+          sizeMultiplier: 1
+          flowMultiplier: 0.66516584
+          time: 34287.707
+          rotation: 0
+          surfaceOffset: 0
+          footprintScale: {x: 1, y: 1}
+          sourceUVScale: {x: 1, y: 1}
+          sourceUVOffset: {x: 0, y: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          hasColor: 1
+        - surfaceId: 
+          worldPosition: {x: 0.788524, y: 0.3562208, z: 0}
+          previousWorldPosition: {x: 0.7787621, y: 0.35405153, z: 0}
+          worldNormal: {x: 0, y: 0, z: 1}
+          direction: {x: 0.9729365, y: 0.23107263, z: 0}
+          projectionDirection: {x: 0, y: 0, z: -1}
+          uv: {x: 0.788524, y: 0.3562208}
+          previousUV: {x: 0.7787621, y: 0.35405153}
+          barycentric: {x: 0, y: 0, z: 0}
+          surfaceIndex: 0
+          triangleIndex: -1
+          uvIsland: -1
+          slotName: 
+          pressure: 1
+          sizeMultiplier: 1
+          flowMultiplier: 0.6264168
+          time: 34287.723
+          rotation: 0
+          surfaceOffset: 0
+          footprintScale: {x: 1, y: 1}
+          sourceUVScale: {x: 1, y: 1}
+          sourceUVOffset: {x: 0, y: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          hasColor: 1
+        - surfaceId: 
+          worldPosition: {x: 0.79813635, y: 0.35892984, z: 0}
+          previousWorldPosition: {x: 0.788524, y: 0.3562208, z: 0}
+          worldNormal: {x: 0, y: 0, z: 1}
+          direction: {x: 0.96634644, y: 0.2572443, z: 0}
+          projectionDirection: {x: 0, y: 0, z: -1}
+          uv: {x: 0.79813635, y: 0.35892984}
+          previousUV: {x: 0.79298, y: 0.35721105}
+          barycentric: {x: 0, y: 0, z: 0}
+          surfaceIndex: 0
+          triangleIndex: -1
+          uvIsland: -1
+          slotName: 
+          pressure: 1
+          sizeMultiplier: 1
+          flowMultiplier: 0.5314796
+          time: 34287.734
+          rotation: 0
+          surfaceOffset: 0
+          footprintScale: {x: 1, y: 1}
+          sourceUVScale: {x: 1, y: 1}
+          sourceUVOffset: {x: 0, y: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          hasColor: 1
+        - surfaceId: 
+          worldPosition: {x: 0.8076232, y: 0.36209214, z: 0}
+          previousWorldPosition: {x: 0.79813635, y: 0.35892984, z: 0}
+          worldNormal: {x: 0, y: 0, z: 1}
+          direction: {x: 0.955278, y: 0.2957093, z: 0}
+          projectionDirection: {x: 0, y: 0, z: -1}
+          uv: {x: 0.8076232, y: 0.36209214}
+          previousUV: {x: 0.79813635, y: 0.35892984}
+          barycentric: {x: 0, y: 0, z: 0}
+          surfaceIndex: 0
+          triangleIndex: -1
+          uvIsland: -1
+          slotName: 
+          pressure: 1
+          sizeMultiplier: 1
+          flowMultiplier: 0.55100155
+          time: 34287.742
+          rotation: 0
+          surfaceOffset: 0
+          footprintScale: {x: 1, y: 1}
+          sourceUVScale: {x: 1, y: 1}
+          sourceUVOffset: {x: 0, y: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          hasColor: 1
+        - surfaceId: 
+          worldPosition: {x: 0.8170001, y: 0.365548, z: 0}
+          previousWorldPosition: {x: 0.8076232, y: 0.36209214, z: 0}
+          worldNormal: {x: 0, y: 0, z: 1}
+          direction: {x: 0.94454557, y: 0.32838044, z: 0}
+          projectionDirection: {x: 0, y: 0, z: -1}
+          uv: {x: 0.8170001, y: 0.365548}
+          previousUV: {x: 0.8130373, y: 0.36389685}
+          barycentric: {x: 0, y: 0, z: 0}
+          surfaceIndex: 0
+          triangleIndex: -1
+          uvIsland: -1
+          slotName: 
+          pressure: 1
+          sizeMultiplier: 1
+          flowMultiplier: 0.66514325
+          time: 34287.75
+          rotation: 0
+          surfaceOffset: 0
+          footprintScale: {x: 1, y: 1}
+          sourceUVScale: {x: 1, y: 1}
+          sourceUVOffset: {x: 0, y: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          hasColor: 1
+        - surfaceId: 
+          worldPosition: {x: 0.8262309, y: 0.36939415, z: 0}
+          previousWorldPosition: {x: 0.8170001, y: 0.365548, z: 0}
+          worldNormal: {x: 0, y: 0, z: 1}
+          direction: {x: 0.9309762, y: 0.36507994, z: 0}
+          projectionDirection: {x: 0, y: 0, z: -1}
+          uv: {x: 0.8262309, y: 0.36939415}
+          previousUV: {x: 0.8170001, y: 0.365548}
+          barycentric: {x: 0, y: 0, z: 0}
+          surfaceIndex: 0
+          triangleIndex: -1
+          uvIsland: -1
+          slotName: 
+          pressure: 1
+          sizeMultiplier: 1
+          flowMultiplier: 0.7107878
+          time: 34287.754
+          rotation: 0
+          surfaceOffset: 0
+          footprintScale: {x: 1, y: 1}
+          sourceUVScale: {x: 1, y: 1}
+          sourceUVOffset: {x: 0, y: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          hasColor: 1
+        - surfaceId: 
+          worldPosition: {x: 0.8354617, y: 0.37324032, z: 0}
+          previousWorldPosition: {x: 0.8262309, y: 0.36939415, z: 0}
+          worldNormal: {x: 0, y: 0, z: 1}
+          direction: {x: 0.92588794, y: 0.37779808, z: 0}
+          projectionDirection: {x: 0, y: 0, z: -1}
+          uv: {x: 0.8354617, y: 0.37324032}
+          previousUV: {x: 0.8262309, y: 0.36939415}
+          barycentric: {x: 0, y: 0, z: 0}
+          surfaceIndex: 0
+          triangleIndex: -1
+          uvIsland: -1
+          slotName: 
+          pressure: 1
+          sizeMultiplier: 1
+          flowMultiplier: 0.5725929
+          time: 34287.76
+          rotation: 0
+          surfaceOffset: 0
+          footprintScale: {x: 1, y: 1}
+          sourceUVScale: {x: 1, y: 1}
+          sourceUVOffset: {x: 0, y: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          hasColor: 1
+        - surfaceId: 
+          worldPosition: {x: 0.8443208, y: 0.37787426, z: 0}
+          previousWorldPosition: {x: 0.8354617, y: 0.37324032, z: 0}
+          worldNormal: {x: 0, y: 0, z: 1}
+          direction: {x: 0.9009455, y: 0.43393233, z: 0}
+          projectionDirection: {x: 0, y: 0, z: -1}
+          uv: {x: 0.8443208, y: 0.37787426}
+          previousUV: {x: 0.8359599, y: 0.37344792}
+          barycentric: {x: 0, y: 0, z: 0}
+          surfaceIndex: 0
+          triangleIndex: -1
+          uvIsland: -1
+          slotName: 
+          pressure: 1
+          sizeMultiplier: 1
+          flowMultiplier: 0.4194082
+          time: 34287.77
+          rotation: 0
+          surfaceOffset: 0
+          footprintScale: {x: 1, y: 1}
+          sourceUVScale: {x: 1, y: 1}
+          sourceUVOffset: {x: 0, y: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          hasColor: 1
+        - surfaceId: 
+          worldPosition: {x: 0.85313004, y: 0.38260388, z: 0}
+          previousWorldPosition: {x: 0.8443208, y: 0.37787426, z: 0}
+          worldNormal: {x: 0, y: 0, z: 1}
+          direction: {x: 0.88820654, y: 0.4594444, z: 0}
+          projectionDirection: {x: 0, y: 0, z: -1}
+          uv: {x: 0.85313004, y: 0.38260388}
+          previousUV: {x: 0.85219675, y: 0.38204393}
+          barycentric: {x: 0, y: 0, z: 0}
+          surfaceIndex: 0
+          triangleIndex: -1
+          uvIsland: -1
+          slotName: 
+          pressure: 1
+          sizeMultiplier: 1
+          flowMultiplier: 0.43176872
+          time: 34287.773
+          rotation: 0
+          surfaceOffset: 0
+          footprintScale: {x: 1, y: 1}
+          sourceUVScale: {x: 1, y: 1}
+          sourceUVOffset: {x: 0, y: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          hasColor: 1
+        - surfaceId: 
+          worldPosition: {x: 0.86170495, y: 0.38774884, z: 0}
+          previousWorldPosition: {x: 0.85313004, y: 0.38260388, z: 0}
+          worldNormal: {x: 0, y: 0, z: 1}
+          direction: {x: 0.8686365, y: 0.49544993, z: 0}
+          projectionDirection: {x: 0, y: 0, z: -1}
+          uv: {x: 0.86170495, y: 0.38774884}
+          previousUV: {x: 0.85313004, y: 0.38260388}
+          barycentric: {x: 0, y: 0, z: 0}
+          surfaceIndex: 0
+          triangleIndex: -1
+          uvIsland: -1
+          slotName: 
+          pressure: 1
+          sizeMultiplier: 1
+          flowMultiplier: 0.5402761
+          time: 34287.785
+          rotation: 0
+          surfaceOffset: 0
+          footprintScale: {x: 1, y: 1}
+          sourceUVScale: {x: 1, y: 1}
+          sourceUVOffset: {x: 0, y: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          hasColor: 1
+        - surfaceId: 
+          worldPosition: {x: 0.8699442, y: 0.3933765, z: 0}
+          previousWorldPosition: {x: 0.86170495, y: 0.38774884, z: 0}
+          worldNormal: {x: 0, y: 0, z: 1}
+          direction: {x: 0.84139735, y: 0.5404171, z: 0}
+          projectionDirection: {x: 0, y: 0, z: -1}
+          uv: {x: 0.8699442, y: 0.3933765}
+          previousUV: {x: 0.8665234, y: 0.3906399}
+          barycentric: {x: 0, y: 0, z: 0}
+          surfaceIndex: 0
+          triangleIndex: -1
+          uvIsland: -1
+          slotName: 
+          pressure: 1
+          sizeMultiplier: 1
+          flowMultiplier: 0.6426812
+          time: 34287.797
+          rotation: 0
+          surfaceOffset: 0
+          footprintScale: {x: 1, y: 1}
+          sourceUVScale: {x: 1, y: 1}
+          sourceUVOffset: {x: 0, y: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          hasColor: 1
+        - surfaceId: 
+          worldPosition: {x: 0.8767189, y: 0.4006742, z: 0}
+          previousWorldPosition: {x: 0.8699442, y: 0.3933765, z: 0}
+          worldNormal: {x: 0, y: 0, z: 1}
+          direction: {x: 0.74217737, y: 0.67020357, z: 0}
+          projectionDirection: {x: 0, y: 0, z: -1}
+          uv: {x: 0.8767189, y: 0.4006742}
+          previousUV: {x: 0.87607455, y: 0.40019098}
+          barycentric: {x: 0, y: 0, z: 0}
+          surfaceIndex: 0
+          triangleIndex: -1
+          uvIsland: -1
+          slotName: 
+          pressure: 1
+          sizeMultiplier: 1
+          flowMultiplier: 0.6424351
+          time: 34287.812
+          rotation: 0
+          surfaceOffset: 0
+          footprintScale: {x: 1, y: 1}
+          sourceUVScale: {x: 1, y: 1}
+          sourceUVOffset: {x: 0, y: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          hasColor: 1
+        - surfaceId: 
+          worldPosition: {x: 0.8834894, y: 0.4078974, z: 0}
+          previousWorldPosition: {x: 0.8767189, y: 0.4006742, z: 0}
+          worldNormal: {x: 0, y: 0, z: 1}
+          direction: {x: 0.7048394, y: 0.709367, z: 0}
+          projectionDirection: {x: 0, y: 0, z: -1}
+          uv: {x: 0.8834894, y: 0.4078974}
+          previousUV: {x: 0.88276035, y: 0.4068768}
+          barycentric: {x: 0, y: 0, z: 0}
+          surfaceIndex: 0
+          triangleIndex: -1
+          uvIsland: -1
+          slotName: 
+          pressure: 1
+          sizeMultiplier: 1
+          flowMultiplier: 0.5348857
+          time: 34287.83
+          rotation: 0
+          surfaceOffset: 0
+          footprintScale: {x: 1, y: 1}
+          sourceUVScale: {x: 1, y: 1}
+          sourceUVOffset: {x: 0, y: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          hasColor: 1
+        - surfaceId: 
+          worldPosition: {x: 0.8900637, y: 0.4152478, z: 0}
+          previousWorldPosition: {x: 0.8834894, y: 0.4078974, z: 0}
+          worldNormal: {x: 0, y: 0, z: 1}
+          direction: {x: 0.6802392, y: 0.7329902, z: 0}
+          projectionDirection: {x: 0, y: 0, z: -1}
+          uv: {x: 0.8900637, y: 0.4152478}
+          previousUV: {x: 0.88753587, y: 0.41356254}
+          barycentric: {x: 0, y: 0, z: 0}
+          surfaceIndex: 0
+          triangleIndex: -1
+          uvIsland: -1
+          slotName: 
+          pressure: 1
+          sizeMultiplier: 1
+          flowMultiplier: 0.45439577
+          time: 34287.848
+          rotation: 0
+          surfaceOffset: 0
+          footprintScale: {x: 1, y: 1}
+          sourceUVScale: {x: 1, y: 1}
+          sourceUVOffset: {x: 0, y: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          hasColor: 1
+        - surfaceId: 
+          worldPosition: {x: 0.8957232, y: 0.4234558, z: 0}
+          previousWorldPosition: {x: 0.8900637, y: 0.4152478, z: 0}
+          worldNormal: {x: 0, y: 0, z: 1}
+          direction: {x: 0.6085286, y: 0.79353195, z: 0}
+          projectionDirection: {x: 0, y: 0, z: -1}
+          uv: {x: 0.8957232, y: 0.4234558}
+          previousUV: {x: 0.8923114, y: 0.41833812}
+          barycentric: {x: 0, y: 0, z: 0}
+          surfaceIndex: 0
+          triangleIndex: -1
+          uvIsland: -1
+          slotName: 
+          pressure: 1
+          sizeMultiplier: 1
+          flowMultiplier: 0.50716376
+          time: 34287.875
+          rotation: 0
+          surfaceOffset: 0
+          footprintScale: {x: 1, y: 1}
+          sourceUVScale: {x: 1, y: 1}
+          sourceUVOffset: {x: 0, y: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          hasColor: 1
+        - surfaceId: 
+          worldPosition: {x: 0.9026008, y: 0.43053767, z: 0}
+          previousWorldPosition: {x: 0.8957232, y: 0.4234558, z: 0}
+          worldNormal: {x: 0, y: 0, z: 1}
+          direction: {x: 0.66684735, y: 0.7451944, z: 0}
+          projectionDirection: {x: 0, y: 0, z: -1}
+          uv: {x: 0.9026008, y: 0.43053767}
+          previousUV: {x: 0.9018625, y: 0.42979944}
+          barycentric: {x: 0, y: 0, z: 0}
+          surfaceIndex: 0
+          triangleIndex: -1
+          uvIsland: -1
+          slotName: 
+          pressure: 1
+          sizeMultiplier: 1
+          flowMultiplier: 0.5827373
+          time: 34287.91
+          rotation: 0
+          surfaceOffset: 0
+          footprintScale: {x: 1, y: 1}
+          sourceUVScale: {x: 1, y: 1}
+          sourceUVOffset: {x: 0, y: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          hasColor: 1
+        - surfaceId: 
+          worldPosition: {x: 0.90800786, y: 0.4383954, z: 0}
+          previousWorldPosition: {x: 0.9026008, y: 0.43053767, z: 0}
+          worldNormal: {x: 0, y: 0, z: 1}
+          direction: {x: 0.60299337, y: 0.79774624, z: 0}
+          projectionDirection: {x: 0, y: 0, z: -1}
+          uv: {x: 0.90800786, y: 0.4383954}
+          previousUV: {x: 0.9075932, y: 0.4383954}
+          barycentric: {x: 0, y: 0, z: 0}
+          surfaceIndex: 0
+          triangleIndex: -1
+          uvIsland: -1
+          slotName: 
+          pressure: 1
+          sizeMultiplier: 1
+          flowMultiplier: 0.7243495
+          time: 34287.977
+          rotation: 0
+          surfaceOffset: 0
+          footprintScale: {x: 1, y: 1}
+          sourceUVScale: {x: 1, y: 1}
+          sourceUVOffset: {x: 0, y: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          hasColor: 1
+        - surfaceId: 
+          worldPosition: {x: 0.9114136, y: 0.44221583, z: 0}
+          previousWorldPosition: {x: 0.90800786, y: 0.4383954, z: 0}
+          worldNormal: {x: 0, y: 0, z: 1}
+          direction: {x: 0.6440547, y: 0.7649795, z: 0}
+          projectionDirection: {x: 0, y: 0, z: -1}
+          uv: {x: 0.9114136, y: 0.44221583}
+          previousUV: {x: 0.9114136, y: 0.44221583}
+          barycentric: {x: 0, y: 0, z: 0}
+          surfaceIndex: 0
+          triangleIndex: -1
+          uvIsland: -1
+          slotName: 
+          pressure: 1
+          sizeMultiplier: 1
+          flowMultiplier: 0.7924534
+          time: 34288.035
+          rotation: 0
+          surfaceOffset: 0
+          footprintScale: {x: 1, y: 1}
+          sourceUVScale: {x: 1, y: 1}
+          sourceUVOffset: {x: 0, y: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          hasColor: 1
